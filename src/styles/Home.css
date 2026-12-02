@@ -1,0 +1,80 @@
+
+.home-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 110px;
+  background: linear-gradient(135deg, #0b1020, #17143a);
+}
+
+.welcome-text {
+  color: #a78bfa;
+  letter-spacing: 3px;
+}
+
+.home-section h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.home-section h1 span {
+  color: #a78bfa;
+}
+
+.home-section h3 {
+  margin-top: 15px;
+  color: #c4b5fd;
+}
+
+.home-description {
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.primary-btn {
+  background: #8b5cf6;
+  color: white;
+  margin-right: 12px;
+}
+
+.outline-btn {
+  border: 1px solid #a78bfa;
+  color: white;
+}
+
+.primary-btn:hover,
+.outline-btn:hover {
+  background: #a78bfa;
+  color: white;
+}
+
+.profile-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #8b5cf6;
+  box-shadow: 0 0 35px #8b5cf6;
+}
+
+.social-links a {
+  color: white;
+  font-size: 28px;
+  margin-right: 20px;
+}
+
+.social-links a:hover {
+  color: #a78bfa;
+}
+
+@media (max-width: 768px) {
+  .home-section h1 {
+    font-size: 35px;
+  }
+
+  .profile-image {
+    width: 220px;
+    height: 220px;
+  }
+}

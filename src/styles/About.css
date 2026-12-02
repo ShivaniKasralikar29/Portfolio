@@ -1,0 +1,14 @@
+
+.about-card {
+  background: #151d32;
+  padding: 35px;
+  border-radius: 15px;
+  line-height: 1.9;
+  color: #cbd5e1;
+  border: 1px solid #29344f;
+}
+
+.about-card h5 {
+  color: #a78bfa;
+  margin-top: 25px;
+}
